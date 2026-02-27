@@ -650,6 +650,28 @@ body {
     width: 90%;
 }
 
+.footer-col a {
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.footer-col a h1 {
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+/* efecto al pasar el mouse */
+.footer-col a:hover h1 {
+    color: #ffc107;
+    transform: scale(1.1);
+}
+
+/* efecto al hacer click */
+.footer-col a:active h1 {
+    transform: scale(0.95);
+}
+
 @media (max-width: 768px) {
 
     .container,
